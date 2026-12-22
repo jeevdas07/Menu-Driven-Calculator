@@ -1,0 +1,28 @@
+--- MENU DRIVEN CALCULATOR ---
+1. Addition
+2. Subtraction
+3. Multiplication
+4. Division
+5. Exit
+Enter your choice: 1
+Enter two numbers: 12 8
+Addition = 20.00
+
+--- MENU DRIVEN CALCULATOR ---
+1. Addition
+2. Subtraction
+3. Multiplication
+4. Division
+5. Exit
+Enter your choice: 4
+Enter two numbers: 10 0
+Cannot divide by zero!
+
+--- MENU DRIVEN CALCULATOR ---
+1. Addition
+2. Subtraction
+3. Multiplication
+4. Division
+5. Exit
+Enter your choice: 5
+Thank you!
